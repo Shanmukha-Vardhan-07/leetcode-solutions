@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3866-first-unique-even-element](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/3866-first-unique-even-element) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0796-rotate-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Shanmukha-Vardhan-07/leetcode-solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
