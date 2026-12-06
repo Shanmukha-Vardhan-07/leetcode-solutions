@@ -7,10 +7,10 @@ class Solution {
         int col=m-1;
 
         while(row<n && col>=0){
-            if(matrix[row][col]==target){
+            if(matrix[row][col] ==target){
                 return true;
             }
-            else if(matrix[row][col]>target){
+            else if(matrix[row][col] > target){
                 col--;
             }
             else{
